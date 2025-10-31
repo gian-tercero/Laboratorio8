@@ -1,0 +1,9 @@
+body 
+{
+	  background-color: #518f51;
+	}
+
+h1, h2, p {
+  text-align: center;
+  color: rgb(77, 29, 57);
+}

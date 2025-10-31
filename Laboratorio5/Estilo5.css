@@ -1,0 +1,16 @@
+body{
+    background-image: url(../Laboratorio5/ness.jpg);
+}
+  h1{
+    color: yellowgreen;
+  }
+
+  h2{
+    color: rebeccapurple;
+  }
+
+  p{
+    text-align: justify;
+    font-size: 15pt;
+  }
+

@@ -1,0 +1,32 @@
+body{
+    background-color: lemonchiffon;
+}
+
+h1,h2,h3{
+    text-align: center;
+    color: darkgreen;
+}
+
+p{
+    text-align: justify;
+    font-size: 15pt;
+    color: gray;
+}
+
+div{
+    text-align: center;
+}
+
+.formato1{
+    width: 90%;
+}
+
+.formato2{
+    width: 40%;
+}
+
+a{
+    font-size: 18pt;
+    color: orange;
+    display: block;
+}

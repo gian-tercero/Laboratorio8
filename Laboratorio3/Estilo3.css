@@ -1,0 +1,15 @@
+body{
+    color: lightblue;
+  }
+  h1{
+    background-color: rgb(156, 116, 123);
+  }
+  div{
+    background-color: rgb(80, 167, 218);
+    height: 100px;
+    width: 100%;
+}
+
+p{
+    background-color: violet;
+}
